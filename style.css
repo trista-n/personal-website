@@ -1,0 +1,14 @@
+h1 {
+    margin-left: 0px; 
+    margin-top: 10px;  
+    font-weight: 1100;
+    font-size: 80px;
+    font-family: 'Fantasy', serif;
+  }
+.color-bar {
+    height: 15.33vh;          
+    background-color: #66d9e8;
+    width: 100%;    
+    position: relative;
+    top: -50px;         
+  }
