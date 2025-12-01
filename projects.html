@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - Tristan Ghosh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed Header Bar -->
+  <header class="header-bar">
+    <div class="header-content">
+      <h1 class="logo">TRISTA.N</h1>
+      <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="interests.html">INTERESTS</a>
+      </nav>
+      <div class="contact-icons">
+        <a href="https://linkedin.com/in/tristan-ghosh-5864212ab" target="_blank" title="LinkedIn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+        </a>
+        <a href="mailto:tristan.ghosh@yale.edu" title="Email">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/>
+          </svg>
+        </a>
+        <a href="#" data-phone="617-599-0938" title="Phone" onclick="return false;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20 22.621l-3.521-6.795c-.008.004-1.974.97-2.064 1.011-2.24 1.086-6.799-7.82-4.609-8.994l2.083-1.026-3.493-6.817-2.106 1.039c-7.202 3.755 4.233 25.982 11.6 22.615.121-.055 2.102-1.029 2.11-1.033z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content Container -->
+  <div style="padding-top: 65px;">
+
+    <!-- Banner Band -->
+    <div style="width: 100%; height: 16vh; background-image: url('https://www.creativefabrica.com/wp-content/uploads/2020/05/10/Horizontal-waves-of-pattern-vector-Graphics-4080263-1.jpg'); background-size: cover; background-position: center;"></div>
+
+    <!-- Section Title Below Banner -->
+    <div style="text-align: center; padding: 20px 0 10px 0; background: white;">
+      <h2 style="font-size: 2.5rem; font-weight: 700; color: #000; font-family: 'Fantasy', serif; letter-spacing: 3px; margin: 0;">PROJECTS</h2>
+    </div>
+
+    <!-- Text Content -->
+    <div style="padding: 20px 40px 60px 40px; max-width: 900px; margin: 0 auto; background: white;">
+
+      <!-- North Rock Capital Section -->
+      <div style="margin-bottom: 40px;">
+        <h2 style="font-size: 2rem; font-weight: 700; color: #000; margin-bottom: 10px; margin-top: 10px; font-family: 'Fantasy', serif;">North Rock Capital Projects</h2>
+        <p style="font-size: 0.95rem; color: #666; margin-bottom: 30px;">Summer 2025 Internship</p>
+
+        <!-- Wildfire Project -->
+        <div style="margin-bottom: 35px;">
+          <h3 style="font-size: 1.5rem; font-weight: 700; color: #000; margin-bottom: 12px; font-family: 'Fantasy', serif;">Wildfire Catastrophe Dashboard</h3>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            This project was designed to address a timing gap the investment team faced: major wildfire events were reaching news sources hours after ignition, leaving the team unable to react in real time. To solve this, I built a system that detects new wildfires instantly, pulls live environmental data, and evaluates each event using a machine-learning model trained on historically market-moving fires.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            The system begins with real-time ignition detection using NASA FIRMS, which provides immediate latitude and longitude coordinates for new fire events. For each detection, the pipeline automatically collects weather and environmental inputs from NOAA, NASA, Meteosource, and other government APIs, including humidity, wind speed and direction, precipitation, temperature, and related variables.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            To build the training dataset, I queried these same APIs for historical weather data at the ignition coordinates of tens of thousands of past fires, creating a large dataset that links ignition conditions to ultimate fire outcomes. From within that set, I isolated roughly fifteen historically significant, market-moving wildfire events and extracted the early-stage weather patterns associated with them.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            Using this data, I trained an XGBoost classification model to identify when the initial conditions of a new fire statistically resemble those that preceded large historical events. For validation, I excluded several major fires from the training set and backtested the model's ability to detect them using only ignition-time data; the model correctly flagged these withheld events.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            In production, whenever a new fire appears in the NASA feed, the system pulls real-time weather data for its coordinates, vectorizes the inputs, runs them through the XGBoost model, and, if the risk score crosses a set threshold, sends an alert to the investment team. This allows the team to identify potentially significant wildfire events hours before they reach mainstream news or market data providers, improving reaction time and situational awareness for insurance-focused trading strategies.
+          </p>
+        </div>
+
+        <!-- Quant Algorithm Project -->
+        <div style="margin-bottom: 35px;">
+          <h3 style="font-size: 1.5rem; font-weight: 700; color: #000; margin-bottom: 12px; font-family: 'Fantasy', serif;">Factor-Based Long/Short Quantitative Algorithm</h3>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            This project involved building a systematic long/short strategy for global insurance stocks using combined ratios as the primary signal. I pulled historical combined ratio data from Bloomberg for the full international insurance universe and ran extensive statistical tests to understand how different factor constructions influenced performance.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            The core process involved testing multiple ways of grouping and scoring the universe. I evaluated tertiles, quartiles, and four-way splits, then applied weighting schemes ranging from z-score-style gradients to simple top-versus-bottom spreads. I also created variations that excluded specific subsectors - such as auto, home, or certain geographic regions - to isolate which segments contributed most to the factor's predictive power.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            Each version of the factor was tested across different rebalancing frequencies, including daily, weekly, monthly, quarterly, and annual schedules, to evaluate turnover effects and signal durability. All grouping, weighting, subsector, and rebalance combinations were run as a large parameter matrix in Python to identify the configurations that produced the strongest risk-adjusted results.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            The best-performing variants consistently showed that underwriting quality is a reliable driver of returns in insurance equities. The final long/short strategy built from these configurations achieved a 1.54 Sharpe ratio, with controlled drawdowns and stable behavior across market regimes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Recruiting CRM Section -->
+      <div style="margin-bottom: 40px; margin-top: 50px;">
+        <h2 style="font-size: 2rem; font-weight: 700; color: #000; margin-bottom: 10px; font-family: 'Fantasy', serif;">Lacrosse Recruiting CRM Platform</h2>
+        <p style="font-size: 0.95rem; color: #666; margin-bottom: 30px;">Under Construction</p>
+
+        <div>
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            I'm building a recruiting CRM for club lacrosse programs that combines my interests in data systems and UX design. The goal is to give coaches a structured, reliable way to track every interaction in the recruiting process and to replace the fragmented mix of spreadsheets, texts, and informal notes that most programs rely on.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            The platform is built around two synchronized data models: a player-specific timeline and a college-specific interaction log. When a player or coach submits an update - such as a call, visit, email, or prospect day - the system timestamps it, attaches the appropriate metadata, and writes it into both the player bucket and the college bucket. This creates a bidirectional record of all activity, making it easy to retrieve past conversations or reconstruct a full recruiting history.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            A central roster grid acts as an interactive interface layer. Players appear as rows, and each player's active colleges populate as columns. Selecting a row opens the full player timeline with all logged interactions; selecting a column opens the college view with aggregated data across the entire program. On the input side, players and coaches use lightweight mobile forms to log updates, which immediately sync to the backend and update the grid, timelines, and relationship objects.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            The system is designed to handle high information volume - across dozens of players and hundreds of college conversations - while maintaining clarity, structure, and fast recall. It also supports future integration with the IMLCA database, allowing clubs to import verified roster and academic information directly into the system.
+          </p>
+
+          <p style="font-size: 1.1rem; line-height: 1.75; color: #333; margin-bottom: 19px;">
+            The result is a purpose-built recruiting infrastructure that streamlines communication, preserves institutional knowledge, and gives coaches a complete, real-time view of each player's recruiting progress.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

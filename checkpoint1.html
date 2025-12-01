@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkpoint 1 - Parallax Scrolling</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed Header Bar -->
+  <header class="header-bar">
+    <div class="header-content">
+      <h1 class="logo">TRISTA.N</h1>
+      <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="#section2">ABOUT</a>
+        <a href="#section3">PROJECTS</a>
+        <a href="#section4">INTERESTS</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Cityscape Background -->
+  <div class="cityscape-layer"></div>
+
+  <!-- Foreground Sections Container -->
+  <div class="parallax-container">
+
+    <!-- Section 1 -->
+    <section class="parallax-section" data-section="1" id="section1">
+      <div class="content-layer">
+        <h1>TRISTAN GHOSH</h1>
+        <p>My Digital Representation</p>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="parallax-section" data-section="2" id="section2">
+      <div class="content-layer">
+        <h1>About Me</h1>
+        <p>This is where you can add information about yourself, your background, and your journey.</p>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="parallax-section" data-section="3" id="section3">
+      <div class="content-layer">
+        <h1>My Projects</h1>
+        <p>Showcase your projects and work here.</p>
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="parallax-section" data-section="4" id="section4">
+      <div class="content-layer">
+        <h1>Interests</h1>
+        <p>Share your interests and hobbies.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="parallax.js"></script>
+</body>
+</html>
